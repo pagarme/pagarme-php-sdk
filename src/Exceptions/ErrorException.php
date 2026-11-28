@@ -78,8 +78,6 @@ class ErrorException extends ApiException
 
     /**
      * Sets Request Property.
-     *
-     * @maps request
      */
     public function setRequestProperty(?array $requestProperty): void
     {
